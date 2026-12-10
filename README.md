@@ -26,7 +26,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arnab_Chattterjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnab-chatterjee-prsnl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arnab_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnab-chatterjee-prsnl/)
 [![Email](https://img.shields.io/badge/Email-arnabchatterjee281205%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnabchatterjee281205@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ArnabOPP-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArnabOPP)
 [![ENGImitra](https://img.shields.io/badge/ENGImitra-Founder,CTO_&_CEO-00008B?style=for-the-badge&logo=openai&logoColor=black)](https://engimitra.in)
@@ -272,9 +272,6 @@ An intelligent processing and hardware modeling project developed for physical o
 
 <img src="https://streak-stats.demolab.com?user=ArnabOPP&theme=tokyonight&border_radius=12&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" width="600"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnabOPP&theme=tokyo-night&hide_border=true&radius=12" alt="GitHub Activity Graph" width="95%"/>
 
 </div>
 
@@ -330,7 +327,7 @@ An intelligent processing and hardware modeling project developed for physical o
 
 ### 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arnab_Chattterjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnab-chatterjee-prsnl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arnab_Chatterjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnab-chatterjee-prsnl/)
 [![Email](https://img.shields.io/badge/Email-arnabchatterjee281205%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnabchatterjee281205@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ArnabOPP-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArnabOPP)
 [![ENGImitra](https://img.shields.io/badge/ENGImitra-Founder,CTO_&_CEO-00F7FF?style=for-the-badge&logo=openai&logoColor=black)](https://engimitra.in)
