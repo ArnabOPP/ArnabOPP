@@ -337,6 +337,8 @@ An intelligent processing and hardware modeling project developed for physical o
 
 <img src="./activity-overview.svg" alt="Arnab's GitHub activity overview" width="95%"/>
 
+<img src="./contribution-calendar.svg" alt="Arnab's contributions in the last year" width="95%"/>
+
 ###
 
 ### 🌐 Connect With Me
