@@ -312,7 +312,7 @@ An intelligent processing and hardware modeling project developed for physical o
 │  🤖  Advanced research-oriented GenAI & Agentic systems     │
 │  🌐  Scalable full stack + data-driven architectures        │
 │  📡  AI + IoT convergence products at scale                 │
-│  🚀  Building AIZenera into a global AI company             │
+│  🚀  Building ENGImitra into a global AI company            │
 │                                                             │
 │  [ Idea ] → [ Research ] → [ Architecture ]                 │
 │          → [ MVP ] → [ Scale ] → [ Impact ]                 │
@@ -332,6 +332,14 @@ An intelligent processing and hardware modeling project developed for physical o
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=ArnabOPP.ArnabOPP&"  />
 </div>
+
+###
+
+### 📈 Contribution Graph
+
+<a href="https://github.com/ArnabOPP">
+  <img src="https://ghchart.rshah.org/ArnabOPP" alt="Arnab's GitHub contribution graph" width="95%"/>
+</a>
 
 ###
 
