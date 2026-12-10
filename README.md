@@ -67,6 +67,7 @@ class Arnab:
 
 ---
 
+<!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
 > **18 pull requests landed upstream across 12 projects** since November 2026 · *last updated 10 Dec 2026*
@@ -75,43 +76,44 @@ class Arnab:
 |---|---|---|
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
-| [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) | `affected` MCP tool and C# static-member call resolution (landed by cherry-pick) | [#5377](https://github.com/Graphify-Labs/graphify/pull/5377) · [#5378](https://github.com/Graphify-Labs/graphify/pull/5378) |
-| [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
-| [**pgadmin-org/pgadmin4**](https://github.com/pgadmin-org/pgadmin4) | Permission enforcement on ad hoc server connections | [#10788](https://github.com/pgadmin-org/pgadmin4/pull/10788) |
-| [**microsoft/vscode-docs**](https://github.com/microsoft/vscode-docs) | Node.js tutorial breakpoint fix | [#10849](https://github.com/microsoft/vscode-docs/pull/10849) |
-| [**mesa/mesa**](https://github.com/mesa/mesa) | Data recorder test fix | [#4157](https://github.com/mesa/mesa/pull/4157) |
-| [**pollinations/pollinations**](https://github.com/pollinations/pollinations) | Reference-image limit for Nova 2 Lite | [#20406](https://github.com/pollinations/pollinations/pull/20406) |
-| [**necoz-oss/is-kit**](https://github.com/necoz-oss/is-kit) | Docs on discriminated-union narrowing | [#461](https://github.com/necoz-oss/is-kit/pull/461) |
+| [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) | `affected` MCP tool and C# static-member call resolution (landed by cherry-pick) | [#5378](https://github.com/Graphify-Labs/graphify/pull/5378) · [#5377](https://github.com/Graphify-Labs/graphify/pull/5377) |
 | [**AOSSIE-Org/Rein**](https://github.com/AOSSIE-Org/Rein) | Server crash and dropped token-save fixes, with tests | [#503](https://github.com/AOSSIE-Org/Rein/pull/503) |
 | [**Flared/docs-api**](https://github.com/Flared/docs-api) | Basic auth documentation for token generation | [#280](https://github.com/Flared/docs-api/pull/280) |
+| [**mesa/mesa**](https://github.com/mesa/mesa) | Data recorder test fix | [#4157](https://github.com/mesa/mesa/pull/4157) |
+| [**microsoft/vscode-docs**](https://github.com/microsoft/vscode-docs) | Node.js tutorial breakpoint fix | [#10849](https://github.com/microsoft/vscode-docs/pull/10849) |
+| [**necoz-oss/is-kit**](https://github.com/necoz-oss/is-kit) | Docs on discriminated-union narrowing | [#461](https://github.com/necoz-oss/is-kit/pull/461) |
 | [**osrf/buildfarm-tools**](https://github.com/osrf/buildfarm-tools) | Docs cleanup and broken link fixes | [#292](https://github.com/osrf/buildfarm-tools/pull/292) |
+| [**pgadmin-org/pgadmin4**](https://github.com/pgadmin-org/pgadmin4) | Permission enforcement on ad hoc server connections | [#10788](https://github.com/pgadmin-org/pgadmin4/pull/10788) |
+| [**pollinations/pollinations**](https://github.com/pollinations/pollinations) | Reference-image limit for Nova 2 Lite | [#20406](https://github.com/pollinations/pollinations/pull/20406) |
+| [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
 <summary><b>🔄 23 more pull requests open across 20 projects</b></summary>
 <br/>
 
-- [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
-- [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) — [#30487](https://github.com/google-gemini/gemini-cli/pull/30487)
-- [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) — [#40301](https://github.com/openvinotoolkit/openvino/pull/40301)
-- [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
-- [**oppia/oppia**](https://github.com/oppia/oppia) — [#28226](https://github.com/oppia/oppia/pull/28226), [#28215](https://github.com/oppia/oppia/pull/28215)
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
+- [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
+- [**oppia/oppia**](https://github.com/oppia/oppia) — [#28226](https://github.com/oppia/oppia/pull/28226), [#28215](https://github.com/oppia/oppia/pull/28215)
+- [**AOSSIE-Org/OpenVerifiableLLM**](https://github.com/AOSSIE-Org/OpenVerifiableLLM) — [#359](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/359)
+- [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
+- [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
+- [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
+- [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
+- [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
+- [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) — [#30487](https://github.com/google-gemini/gemini-cli/pull/30487)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
 - [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) — [#5388](https://github.com/Graphify-Labs/graphify/pull/5388)
-- [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
-- [**pollinations/pollinations**](https://github.com/pollinations/pollinations) — [#20405](https://github.com/pollinations/pollinations/pull/20405)
-- [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
-- [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
+- [**HSF/phoenix**](https://github.com/HSF/phoenix) — [#1077](https://github.com/HSF/phoenix/pull/1077)
+- [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
 - [**mllam/neural-lam**](https://github.com/mllam/neural-lam) — [#897](https://github.com/mllam/neural-lam/pull/897)
 - [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) — [#159](https://github.com/mllam/weather-model-graphs/pull/159)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
-- [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
-- [**HSF/phoenix**](https://github.com/HSF/phoenix) — [#1077](https://github.com/HSF/phoenix/pull/1077)
-- [**AOSSIE-Org/OpenVerifiableLLM**](https://github.com/AOSSIE-Org/OpenVerifiableLLM) — [#359](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/359)
-- [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
-- [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
+- [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) — [#40301](https://github.com/openvinotoolkit/openvino/pull/40301)
+- [**pollinations/pollinations**](https://github.com/pollinations/pollinations) — [#20405](https://github.com/pollinations/pollinations/pull/20405)
+- [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
 
 </details>
+<!-- OSS:END -->
 
 ---
 
