@@ -335,12 +335,6 @@ An intelligent processing and hardware modeling project developed for physical o
 
 ###
 
-<img src="./activity-overview.svg" alt="Arnab's GitHub activity overview" width="95%"/>
-
-<img src="./contribution-calendar.svg" alt="Arnab's contributions in the last year" width="95%"/>
-
-###
-
 ### 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arnab_Chattterjee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnab-chatterjee-prsnl/)
