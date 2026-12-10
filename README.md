@@ -335,11 +335,7 @@ An intelligent processing and hardware modeling project developed for physical o
 
 ###
 
-### 📈 Contribution Graph
-
-<a href="https://github.com/ArnabOPP">
-  <img src="https://ghchart.rshah.org/ArnabOPP" alt="Arnab's GitHub contribution graph" width="95%"/>
-</a>
+<img src="./activity-overview.svg" alt="Arnab's GitHub activity overview" width="95%"/>
 
 ###
 
