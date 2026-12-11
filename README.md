@@ -68,12 +68,13 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **18 pull requests landed upstream across 12 projects** since November 2026 · *last updated 10 Dec 2026*
+> **20 pull requests landed upstream across 13 projects** since November 2026 · *last updated 11 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
+| [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | keep quotes in hook and check commands on Windows; run hook and post-edit check tests on Windows | [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
 | [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) | `affected` MCP tool and C# static-member call resolution (landed by cherry-pick) | [#5378](https://github.com/Graphify-Labs/graphify/pull/5378) · [#5377](https://github.com/Graphify-Labs/graphify/pull/5377) |
 | [**AOSSIE-Org/Rein**](https://github.com/AOSSIE-Org/Rein) | Server crash and dropped token-save fixes, with tests | [#503](https://github.com/AOSSIE-Org/Rein/pull/503) |
 | [**Flared/docs-api**](https://github.com/Flared/docs-api) | Basic auth documentation for token generation | [#280](https://github.com/Flared/docs-api/pull/280) |
@@ -86,7 +87,7 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 23 more pull requests open across 20 projects</b></summary>
+<summary><b>🔄 22 more pull requests open across 19 projects</b></summary>
 <br/>
 
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
@@ -96,9 +97,9 @@ class Arnab:
 - [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
 - [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
 - [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
+- [**elixpo/falera**](https://github.com/elixpo/falera) — [#243](https://github.com/elixpo/falera/pull/243)
 - [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
 - [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
-- [**google-gemini/gemini-cli**](https://github.com/google-gemini/gemini-cli) — [#30487](https://github.com/google-gemini/gemini-cli/pull/30487)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
 - [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) — [#5388](https://github.com/Graphify-Labs/graphify/pull/5388)
 - [**HSF/phoenix**](https://github.com/HSF/phoenix) — [#1077](https://github.com/HSF/phoenix/pull/1077)
@@ -107,7 +108,6 @@ class Arnab:
 - [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) — [#159](https://github.com/mllam/weather-model-graphs/pull/159)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
 - [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) — [#40301](https://github.com/openvinotoolkit/openvino/pull/40301)
-- [**pollinations/pollinations**](https://github.com/pollinations/pollinations) — [#20405](https://github.com/pollinations/pollinations/pull/20405)
 - [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
 
 </details>
