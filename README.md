@@ -68,10 +68,11 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **20 pull requests landed upstream across 13 projects** since November 2026 · *last updated 11 Dec 2026*
+> **26 pull requests landed upstream across 14 projects** since November 2026 · *last updated 12 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
+| [**elixpo/falera**](https://github.com/elixpo/falera) | add the firmware build and flashing guide; bring the breadboard parts list up to date with pins.py; group the breadboard pinout by part and check it against pins.py; and 3 more | [#254](https://github.com/elixpo/falera/pull/254) · [#253](https://github.com/elixpo/falera/pull/253) · [#252](https://github.com/elixpo/falera/pull/252) · [#251](https://github.com/elixpo/falera/pull/251) · [#250](https://github.com/elixpo/falera/pull/250) · [#243](https://github.com/elixpo/falera/pull/243) |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
 | [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | keep quotes in hook and check commands on Windows; run hook and post-edit check tests on Windows | [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
@@ -87,9 +88,11 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 22 more pull requests open across 19 projects</b></summary>
+<summary><b>🔄 27 more pull requests open across 20 projects</b></summary>
 <br/>
 
+- [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) — [#396](https://github.com/elixpo/crumb.elixpo/pull/396), [#395](https://github.com/elixpo/crumb.elixpo/pull/395), [#394](https://github.com/elixpo/crumb.elixpo/pull/394), [#393](https://github.com/elixpo/crumb.elixpo/pull/393)
+- [**elixpo/falera**](https://github.com/elixpo/falera) — [#264](https://github.com/elixpo/falera/pull/264), [#263](https://github.com/elixpo/falera/pull/263)
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
 - [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
 - [**oppia/oppia**](https://github.com/oppia/oppia) — [#28226](https://github.com/oppia/oppia/pull/28226), [#28215](https://github.com/oppia/oppia/pull/28215)
@@ -97,7 +100,6 @@ class Arnab:
 - [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
 - [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
 - [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
-- [**elixpo/falera**](https://github.com/elixpo/falera) — [#243](https://github.com/elixpo/falera/pull/243)
 - [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
 - [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
