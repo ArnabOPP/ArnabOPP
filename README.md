@@ -68,7 +68,7 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **30 pull requests landed upstream across 14 projects** since November 2026 · *last updated 13 Dec 2026*
+> **31 pull requests landed upstream across 15 projects** since November 2026 · *last updated 14 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
@@ -81,6 +81,7 @@ class Arnab:
 | [**Flared/docs-api**](https://github.com/Flared/docs-api) | Basic auth documentation for token generation | [#280](https://github.com/Flared/docs-api/pull/280) |
 | [**mesa/mesa**](https://github.com/mesa/mesa) | Data recorder test fix | [#4157](https://github.com/mesa/mesa/pull/4157) |
 | [**microsoft/vscode-docs**](https://github.com/microsoft/vscode-docs) | Node.js tutorial breakpoint fix | [#10849](https://github.com/microsoft/vscode-docs/pull/10849) |
+| [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) | Clamp max\_num\_neighbours to the number of source nodes | [#159](https://github.com/mllam/weather-model-graphs/pull/159) |
 | [**necoz-oss/is-kit**](https://github.com/necoz-oss/is-kit) | Docs on discriminated-union narrowing | [#461](https://github.com/necoz-oss/is-kit/pull/461) |
 | [**osrf/buildfarm-tools**](https://github.com/osrf/buildfarm-tools) | Docs cleanup and broken link fixes | [#292](https://github.com/osrf/buildfarm-tools/pull/292) |
 | [**pgadmin-org/pgadmin4**](https://github.com/pgadmin-org/pgadmin4) | Permission enforcement on ad hoc server connections | [#10788](https://github.com/pgadmin-org/pgadmin4/pull/10788) |
@@ -88,7 +89,7 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 26 more pull requests open across 21 projects</b></summary>
+<summary><b>🔄 25 more pull requests open across 20 projects</b></summary>
 <br/>
 
 - [**elixpo/falera**](https://github.com/elixpo/falera) — [#264](https://github.com/elixpo/falera/pull/264), [#263](https://github.com/elixpo/falera/pull/263)
@@ -108,7 +109,6 @@ class Arnab:
 - [**HSF/phoenix**](https://github.com/HSF/phoenix) — [#1077](https://github.com/HSF/phoenix/pull/1077)
 - [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
 - [**mllam/neural-lam**](https://github.com/mllam/neural-lam) — [#897](https://github.com/mllam/neural-lam/pull/897)
-- [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) — [#159](https://github.com/mllam/weather-model-graphs/pull/159)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
 - [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) — [#40301](https://github.com/openvinotoolkit/openvino/pull/40301)
 - [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
