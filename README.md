@@ -68,12 +68,12 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **31 pull requests landed upstream across 15 projects** since November 2026 · *last updated 14 Dec 2026*
+> **34 pull requests landed upstream across 16 projects** since November 2026 · *last updated 15 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
+| [**elixpo/falera**](https://github.com/elixpo/falera) | run the host tests on Windows too; check the breadboard parts list against pins.py; add the firmware build and flashing guide; and 5 more | [#264](https://github.com/elixpo/falera/pull/264) · [#263](https://github.com/elixpo/falera/pull/263) · [#254](https://github.com/elixpo/falera/pull/254) · [#253](https://github.com/elixpo/falera/pull/253) · [#252](https://github.com/elixpo/falera/pull/252) · [#251](https://github.com/elixpo/falera/pull/251) · [#250](https://github.com/elixpo/falera/pull/250) · [#243](https://github.com/elixpo/falera/pull/243) |
 | [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | complete half-typed commands in PowerShell; add a command-line reference page; cover supervisor process reuse and replacement; and 3 more | [#396](https://github.com/elixpo/crumb.elixpo/pull/396) · [#395](https://github.com/elixpo/crumb.elixpo/pull/395) · [#394](https://github.com/elixpo/crumb.elixpo/pull/394) · [#393](https://github.com/elixpo/crumb.elixpo/pull/393) · [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
-| [**elixpo/falera**](https://github.com/elixpo/falera) | add the firmware build and flashing guide; bring the breadboard parts list up to date with pins.py; group the breadboard pinout by part and check it against pins.py; and 3 more | [#254](https://github.com/elixpo/falera/pull/254) · [#253](https://github.com/elixpo/falera/pull/253) · [#252](https://github.com/elixpo/falera/pull/252) · [#251](https://github.com/elixpo/falera/pull/251) · [#250](https://github.com/elixpo/falera/pull/250) · [#243](https://github.com/elixpo/falera/pull/243) |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
 | [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) | `affected` MCP tool and C# static-member call resolution (landed by cherry-pick) | [#5378](https://github.com/Graphify-Labs/graphify/pull/5378) · [#5377](https://github.com/Graphify-Labs/graphify/pull/5377) |
@@ -83,16 +83,16 @@ class Arnab:
 | [**microsoft/vscode-docs**](https://github.com/microsoft/vscode-docs) | Node.js tutorial breakpoint fix | [#10849](https://github.com/microsoft/vscode-docs/pull/10849) |
 | [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) | Clamp max\_num\_neighbours to the number of source nodes | [#159](https://github.com/mllam/weather-model-graphs/pull/159) |
 | [**necoz-oss/is-kit**](https://github.com/necoz-oss/is-kit) | Docs on discriminated-union narrowing | [#461](https://github.com/necoz-oss/is-kit/pull/461) |
+| [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) | Fix typos in Python API docstrings and docs | [#40301](https://github.com/openvinotoolkit/openvino/pull/40301) |
 | [**osrf/buildfarm-tools**](https://github.com/osrf/buildfarm-tools) | Docs cleanup and broken link fixes | [#292](https://github.com/osrf/buildfarm-tools/pull/292) |
 | [**pgadmin-org/pgadmin4**](https://github.com/pgadmin-org/pgadmin4) | Permission enforcement on ad hoc server connections | [#10788](https://github.com/pgadmin-org/pgadmin4/pull/10788) |
 | [**pollinations/pollinations**](https://github.com/pollinations/pollinations) | Reference-image limit for Nova 2 Lite | [#20406](https://github.com/pollinations/pollinations/pull/20406) |
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 25 more pull requests open across 20 projects</b></summary>
+<summary><b>🔄 22 more pull requests open across 18 projects</b></summary>
 <br/>
 
-- [**elixpo/falera**](https://github.com/elixpo/falera) — [#264](https://github.com/elixpo/falera/pull/264), [#263](https://github.com/elixpo/falera/pull/263)
 - [**elixpo/sketch.elixpo**](https://github.com/elixpo/sketch.elixpo) — [#284](https://github.com/elixpo/sketch.elixpo/pull/284), [#283](https://github.com/elixpo/sketch.elixpo/pull/283)
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
 - [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
@@ -110,7 +110,6 @@ class Arnab:
 - [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
 - [**mllam/neural-lam**](https://github.com/mllam/neural-lam) — [#897](https://github.com/mllam/neural-lam/pull/897)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
-- [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) — [#40301](https://github.com/openvinotoolkit/openvino/pull/40301)
 - [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
 
 </details>
