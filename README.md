@@ -68,7 +68,7 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **34 pull requests landed upstream across 16 projects** since November 2026 · *last updated 15 Dec 2026*
+> **36 pull requests landed upstream across 17 projects** since November 2026 · *last updated 19 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
@@ -76,6 +76,7 @@ class Arnab:
 | [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | complete half-typed commands in PowerShell; add a command-line reference page; cover supervisor process reuse and replacement; and 3 more | [#396](https://github.com/elixpo/crumb.elixpo/pull/396) · [#395](https://github.com/elixpo/crumb.elixpo/pull/395) · [#394](https://github.com/elixpo/crumb.elixpo/pull/394) · [#393](https://github.com/elixpo/crumb.elixpo/pull/393) · [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
+| [**elixpo/sketch.elixpo**](https://github.com/elixpo/sketch.elixpo) | cover the MCP template client; cover the web-embed allowlist | [#284](https://github.com/elixpo/sketch.elixpo/pull/284) · [#283](https://github.com/elixpo/sketch.elixpo/pull/283) |
 | [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) | `affected` MCP tool and C# static-member call resolution (landed by cherry-pick) | [#5378](https://github.com/Graphify-Labs/graphify/pull/5378) · [#5377](https://github.com/Graphify-Labs/graphify/pull/5377) |
 | [**AOSSIE-Org/Rein**](https://github.com/AOSSIE-Org/Rein) | Server crash and dropped token-save fixes, with tests | [#503](https://github.com/AOSSIE-Org/Rein/pull/503) |
 | [**Flared/docs-api**](https://github.com/Flared/docs-api) | Basic auth documentation for token generation | [#280](https://github.com/Flared/docs-api/pull/280) |
@@ -90,10 +91,9 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 22 more pull requests open across 18 projects</b></summary>
+<summary><b>🔄 20 more pull requests open across 17 projects</b></summary>
 <br/>
 
-- [**elixpo/sketch.elixpo**](https://github.com/elixpo/sketch.elixpo) — [#284](https://github.com/elixpo/sketch.elixpo/pull/284), [#283](https://github.com/elixpo/sketch.elixpo/pull/283)
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
 - [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
 - [**oppia/oppia**](https://github.com/oppia/oppia) — [#28226](https://github.com/oppia/oppia/pull/28226), [#28215](https://github.com/oppia/oppia/pull/28215)
