@@ -68,12 +68,12 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **36 pull requests landed upstream across 17 projects** since November 2026 · *last updated 19 Dec 2026*
+> **37 pull requests landed upstream across 17 projects** since November 2026 · *last updated 20 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
 | [**elixpo/falera**](https://github.com/elixpo/falera) | run the host tests on Windows too; check the breadboard parts list against pins.py; add the firmware build and flashing guide; and 5 more | [#264](https://github.com/elixpo/falera/pull/264) · [#263](https://github.com/elixpo/falera/pull/263) · [#254](https://github.com/elixpo/falera/pull/254) · [#253](https://github.com/elixpo/falera/pull/253) · [#252](https://github.com/elixpo/falera/pull/252) · [#251](https://github.com/elixpo/falera/pull/251) · [#250](https://github.com/elixpo/falera/pull/250) · [#243](https://github.com/elixpo/falera/pull/243) |
-| [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | complete half-typed commands in PowerShell; add a command-line reference page; cover supervisor process reuse and replacement; and 3 more | [#396](https://github.com/elixpo/crumb.elixpo/pull/396) · [#395](https://github.com/elixpo/crumb.elixpo/pull/395) · [#394](https://github.com/elixpo/crumb.elixpo/pull/394) · [#393](https://github.com/elixpo/crumb.elixpo/pull/393) · [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
+| [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) | ignore words after the cursor in PowerShell completion; complete half-typed commands in PowerShell; add a command-line reference page; and 4 more | [#412](https://github.com/elixpo/crumb.elixpo/pull/412) · [#396](https://github.com/elixpo/crumb.elixpo/pull/396) · [#395](https://github.com/elixpo/crumb.elixpo/pull/395) · [#394](https://github.com/elixpo/crumb.elixpo/pull/394) · [#393](https://github.com/elixpo/crumb.elixpo/pull/393) · [#375](https://github.com/elixpo/crumb.elixpo/pull/375) · [#374](https://github.com/elixpo/crumb.elixpo/pull/374) |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) | Keyboard and screen-reader accessibility for blocks, plus test coverage | [#10520](https://github.com/sugarlabs/musicblocks/pull/10520) · [#10519](https://github.com/sugarlabs/musicblocks/pull/10519) · [#10516](https://github.com/sugarlabs/musicblocks/pull/10516) · [#10510](https://github.com/sugarlabs/musicblocks/pull/10510) |
 | [**awslabs/aws-support-tools**](https://github.com/awslabs/aws-support-tools) | MWAA network check and test fixes, EC2 script crash fix | [#353](https://github.com/awslabs/aws-support-tools/pull/353) · [#352](https://github.com/awslabs/aws-support-tools/pull/352) · [#351](https://github.com/awslabs/aws-support-tools/pull/351) |
 | [**elixpo/sketch.elixpo**](https://github.com/elixpo/sketch.elixpo) | cover the MCP template client; cover the web-embed allowlist | [#284](https://github.com/elixpo/sketch.elixpo/pull/284) · [#283](https://github.com/elixpo/sketch.elixpo/pull/283) |
@@ -91,7 +91,7 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 20 more pull requests open across 17 projects</b></summary>
+<summary><b>🔄 19 more pull requests open across 16 projects</b></summary>
 <br/>
 
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
@@ -101,7 +101,6 @@ class Arnab:
 - [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
 - [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
 - [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
-- [**elixpo/crumb.elixpo**](https://github.com/elixpo/crumb.elixpo) — [#412](https://github.com/elixpo/crumb.elixpo/pull/412)
 - [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
 - [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
