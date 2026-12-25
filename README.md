@@ -68,7 +68,7 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **39 pull requests landed upstream across 19 projects** since November 2026 · *last updated 22 Dec 2026*
+> **39 pull requests landed upstream across 19 projects** since November 2026 · *last updated 25 Dec 2026*
 
 | Project | What landed | PRs |
 |---|---|---|
@@ -93,14 +93,13 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 16 more pull requests open across 14 projects</b></summary>
+<summary><b>🔄 15 more pull requests open across 13 projects</b></summary>
 <br/>
 
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
 - [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
 - [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
 - [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
-- [**cBioPortal/cbioportal**](https://github.com/cBioPortal/cbioportal) — [#12529](https://github.com/cBioPortal/cbioportal/pull/12529)
 - [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
 - [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
