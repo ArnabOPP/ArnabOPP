@@ -68,7 +68,7 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **39 pull requests landed upstream across 19 projects** since November 2026 · *last updated 25 Dec 2026*
+> **40 pull requests landed upstream across 20 projects** since November 2026 · *last updated 1 Jan 2027*
 
 | Project | What landed | PRs |
 |---|---|---|
@@ -83,6 +83,7 @@ class Arnab:
 | [**Flared/docs-api**](https://github.com/Flared/docs-api) | Basic auth documentation for token generation | [#280](https://github.com/Flared/docs-api/pull/280) |
 | [**HSF/phoenix**](https://github.com/HSF/phoenix) | refresh a fixed overlay with the new event as a snapshot | [#1077](https://github.com/HSF/phoenix/pull/1077) |
 | [**mesa/mesa**](https://github.com/mesa/mesa) | Data recorder test fix | [#4157](https://github.com/mesa/mesa/pull/4157) |
+| [**microsoft/vscode**](https://github.com/microsoft/vscode) | Honor `chat.tools.eligibleForAutoApproval: false` for extension tools by unqualified name | [#352597](https://github.com/microsoft/vscode/pull/352597) |
 | [**microsoft/vscode-docs**](https://github.com/microsoft/vscode-docs) | Node.js tutorial breakpoint fix | [#10849](https://github.com/microsoft/vscode-docs/pull/10849) |
 | [**mllam/weather-model-graphs**](https://github.com/mllam/weather-model-graphs) | Clamp max\_num\_neighbours to the number of source nodes | [#159](https://github.com/mllam/weather-model-graphs/pull/159) |
 | [**necoz-oss/is-kit**](https://github.com/necoz-oss/is-kit) | Docs on discriminated-union narrowing | [#461](https://github.com/necoz-oss/is-kit/pull/461) |
@@ -93,17 +94,17 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 15 more pull requests open across 13 projects</b></summary>
+<summary><b>🔄 14 more pull requests open across 13 projects</b></summary>
 <br/>
 
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
-- [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#352597](https://github.com/microsoft/vscode/pull/352597), [#350837](https://github.com/microsoft/vscode/pull/350837)
 - [**AOSSIE-Org/PictoPy**](https://github.com/AOSSIE-Org/PictoPy) — [#1756](https://github.com/AOSSIE-Org/PictoPy/pull/1756)
 - [**ArduPilot/ardupilot**](https://github.com/ArduPilot/ardupilot) — [#35310](https://github.com/ArduPilot/ardupilot/pull/35310)
 - [**Flared/docs-api**](https://github.com/Flared/docs-api) — [#281](https://github.com/Flared/docs-api/pull/281)
 - [**Flared/lacuna**](https://github.com/Flared/lacuna) — [#171](https://github.com/Flared/lacuna/pull/171)
 - [**google/zerocopy**](https://github.com/google/zerocopy) — [#4030](https://github.com/google/zerocopy/pull/4030)
 - [**Graphify-Labs/graphify**](https://github.com/Graphify-Labs/graphify) — [#5388](https://github.com/Graphify-Labs/graphify/pull/5388)
+- [**microsoft/vscode**](https://github.com/microsoft/vscode) — [#350837](https://github.com/microsoft/vscode/pull/350837)
 - [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
 - [**mllam/neural-lam**](https://github.com/mllam/neural-lam) — [#897](https://github.com/mllam/neural-lam/pull/897)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
