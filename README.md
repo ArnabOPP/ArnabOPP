@@ -68,7 +68,7 @@ class Arnab:
 <!-- OSS:START -->
 ## 🌍 Open Source Contributions
 
-> **40 pull requests landed upstream across 20 projects** since November 2026 · *last updated 1 Jan 2027*
+> **40 pull requests landed upstream across 20 projects** since November 2026 · *last updated 2 Jan 2027*
 
 | Project | What landed | PRs |
 |---|---|---|
@@ -94,7 +94,7 @@ class Arnab:
 | [**TheHPXProject/hpx**](https://github.com/TheHPXProject/hpx) | Different-type sentinels in parallel ranges set operations (C++) | [#8250](https://github.com/TheHPXProject/hpx/pull/8250) |
 
 <details>
-<summary><b>🔄 14 more pull requests open across 13 projects</b></summary>
+<summary><b>🔄 13 more pull requests open across 12 projects</b></summary>
 <br/>
 
 - [**kubeflow/spark-operator**](https://github.com/kubeflow/spark-operator) — [#3358](https://github.com/kubeflow/spark-operator/pull/3358), [#3339](https://github.com/kubeflow/spark-operator/pull/3339)
@@ -108,7 +108,6 @@ class Arnab:
 - [**microsoft/vscode-python-debugger**](https://github.com/microsoft/vscode-python-debugger) — [#1160](https://github.com/microsoft/vscode-python-debugger/pull/1160)
 - [**mllam/neural-lam**](https://github.com/mllam/neural-lam) — [#897](https://github.com/mllam/neural-lam/pull/897)
 - [**neurostuff/NiMARE**](https://github.com/neurostuff/NiMARE) — [#1197](https://github.com/neurostuff/NiMARE/pull/1197)
-- [**oppia/oppia**](https://github.com/oppia/oppia) — [#28215](https://github.com/oppia/oppia/pull/28215)
 - [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) — [#10522](https://github.com/sugarlabs/musicblocks/pull/10522)
 
 </details>
